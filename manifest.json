@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Pin Guard",
+  "version": "1.0",
+  "description": "Close-tab shortcut unloads pinned tabs instead of closing them.",
+  "background": { "service_worker": "background.js" },
+  "commands": {
+    "close-or-unload": { "description": "Close tab (unload if pinned)" }
+  }
+}
